@@ -15,15 +15,11 @@ Initial release.
 - Accurate integer timing: media timescale set to `fps_num`, sample duration
   set to `fps_den`, so rationals like `60000/1001` produce a drift-free
   duration table.
-- `Mp4Writer::finish` returns the underlying writer so callers can inspect
-  the produced bytes or reuse the sink.
+- `Mp4Writer::finish` consumes the muxer and returns the underlying writer,
+  so callers can inspect the produced bytes or reuse the sink.
 - `Mp4Writer::frames_written()` accessor.
-- MIT license, README, changelog, and a smoke-test example (`gen_test`).
+- `Error` enum (`Io`, `NoFrames`, `InvalidFps`) implementing
+  `std::error::Error`; zero FPS is rejected at construction time.
+- MIT license, README, and a smoke-test example (`gen_test`).
 
-### Errors
-- `Mp4Writer::new` now returns `Result` and rejects a zero FPS with
-  `Error::InvalidFps` instead of panicking.
-- `Error::Io` wraps `std::io::Error`; `Error` implements `std::error::Error`.
-
-[Unreleased]: https://github.com/NameOfShadow/mp4_muxer/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/NameOfShadow/mp4_muxer/releases/tag/v0.1.0

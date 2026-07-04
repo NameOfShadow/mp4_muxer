@@ -11,7 +11,7 @@
 //! * Writes a valid, seekable `.mp4` in a single pass.
 //! * Uses AV1 (`av01`) as the video codec.
 //! * Handles files larger than 4 GiB by transparently switching to 64-bit
-//!   chunk offsets ([`co64`] instead of [`stco`]).
+//!   chunk offsets (`co64` instead of `stco`).
 //! * Zero runtime dependencies.
 //!
 //! ## What it doesn't do
