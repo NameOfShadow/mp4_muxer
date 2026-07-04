@@ -1,0 +1,19 @@
+[package]
+name = "mp4_muxer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.56"
+description = "Zero-dependency MP4 muxer for AV1 video streams"
+license = "MIT"
+repository = "https://github.com/NameOfShadow/mp4_muxer"
+readme = "README.md"
+keywords = ["mp4", "muxer", "av1", "video", "isobmff"]
+categories = ["multimedia::video", "encoding"]
+
+[lib]
+name = "mp4_muxer"
+path = "src/lib.rs"
+
+[[example]]
+name = "gen_test"
+path = "examples/gen_test.rs"

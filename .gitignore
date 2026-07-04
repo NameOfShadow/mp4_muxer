@@ -1,0 +1,13 @@
+/target
+Cargo.lock
+**/*.rs.bk
+
+# Example output
+/test_output.mp4
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.claude/
+.vscode/
+*.swp
